@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f766e">
+  <title>ميثاق | مواصفات شريك الحياة</title>
+  <meta name="description" content="نموذج شخصي منظم لتحديد مواصفات شريك الحياة، يعمل دون خادم ويمكن نشره على GitHub Pages.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="ميثاق الصفحة الرئيسية"><span class="brand-mark">م</span><span><b>ميثاق</b><small>اختيار واعٍ لشريك الحياة</small></span></a>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="تغيير المظهر">◐ <span>المظهر</span></button>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">نموذج شخصي — دون حساب</span>
+        <h1>اختَر شريك حياتك<br><em>بوضوح ووعي</em></h1>
+        <p>رتّب أولوياتك، واكتب ما يهمك في علاقة قائمة على الاحترام والتفاهم والمسؤولية.</p>
+        <div class="hero-tags"><span>خصوصية محلية</span><span>قابل للطباعة</span><span>يدعم الزوج والزوجة</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="heart">♡</div><span class="spark s1">✦</span><span class="spark s2">✧</span></div>
+    </section>
+
+    <div class="privacy-note"><span class="lock">♧</span><div><b>بياناتك تبقى على جهازك</b><p>هذا النموذج لا يرسل البيانات إلى أي خادم. يمكنك حفظها محلياً أو تنزيل نسخة منها. تجنّب إدخال معلومات حساسة لا تحتاجها.</p></div></div>
+
+    <section class="form-shell">
+      <div class="form-heading">
+        <div><span class="eyebrow">ملف التفضيلات</span><h2>مواصفات شريك الحياة</h2></div>
+        <div class="progress-wrap"><span id="progressLabel">اكتمال النموذج 0%</span><div class="progress"><span id="progressBar"></span></div></div>
+      </div>
+
+      <form id="partnerForm">
+        <section class="form-section">
+          <div class="section-title"><span class="section-icon">01</span><div><h3>من تبحث عنه؟</h3><p>ابدأ بتحديد نوع الملف والبيانات الأساسية.</p></div></div>
+          <div class="grid two">
+            <label class="field"><span>أبحث عن <b>*</b></span><select name="seeking" required><option value="">اختر</option><option value="wife">زوجة</option><option value="husband">زوج</option></select></label>
+            <label class="field"><span>اسم الملف (اختياري)</span><input name="profileName" placeholder="مثلاً: شريك الحياة المناسب"></label>
+            <label class="field"><span>العمر المناسب</span><div class="range-inputs"><input name="ageMin" type="number" min="18" max="100" placeholder="من"><span>إلى</span><input name="ageMax" type="number" min="18" max="100" placeholder="إلى"></div></label>
+            <label class="field"><span>الحالة الاجتماعية</span><select name="marital"><option value="">لا يهم / لم أحدد</option><option>أعزب/عزباء</option><option>مطلق/مطلقة</option><option>أرمل/أرملة</option><option>لا مانع من أي حالة</option></select></label>
+            <label class="field"><span>مكان الإقامة المفضّل</span><input name="location" placeholder="المدينة أو المنطقة"></label>
+            <label class="field"><span>هل تقبل الانتقال؟</span><select name="relocation"><option value="">لم أحدد</option><option>نعم</option><option>لا</option><option>حسب الظروف</option></select></label>
+          </div>
+        </section>
+
+        <section class="form-section">
+          <div class="section-title"><span class="section-icon">02</span><div><h3>القيم والشخصية</h3><p>اختر الصفات التي تمثّل أساس العلاقة بالنسبة لك.</p></div></div>
+          <div class="check-grid">
+            <label class="check-card"><input type="checkbox" name="values" value="الدين والالتزام"><span>الدين والالتزام</span></label>
+            <label class="check-card"><input type="checkbox" name="values" value="الصدق والأمانة"><span>الصدق والأمانة</span></label>
+            <label class="check-card"><input type="checkbox" name="values" value="الاحترام المتبادل"><span>الاحترام المتبادل</span></label>
+            <label class="check-card"><input type="checkbox" name="values" value="الرحمة والاحتواء"><span>الرحمة والاحتواء</span></label>
+            <label class="check-card"><input type="checkbox" name="values" value="الحوار وحل الخلاف"><span>الحوار وحل الخلاف</span></label>
+            <label class="check-card"><input type="checkbox" name="values" value="تحمّل المسؤولية"><span>تحمّل المسؤولية</span></label>
+            <label class="check-card"><input type="checkbox" name="values" value="الطموح والتطور"><span>الطموح والتطور</span></label>
+            <label class="check-card"><input type="checkbox" name="values" value="المرح وخفة الروح"><span>المرح وخفة الروح</span></label>
+          </div>
+          <label class="field full"><span>صفات أخرى مهمة</span><textarea name="personality" rows="3" placeholder="اكتب الصفات التي تتمنى وجودها..."></textarea></label>
+        </section>
+
+        <section class="form-section">
+          <div class="section-title"><span class="section-icon">03</span><div><h3>التعليم والعمل والطموح</h3><p>تفضيلات مرنة تساعد على فهم نمط الحياة.</p></div></div>
+          <div class="grid two">
+            <label class="field"><span>المستوى التعليمي</span><select name="education"><option value="">لا يشترط</option><option>أساس / ثانوي</option><option>دبلوم</option><option>جامعي</option><option>دراسات عليا</option><option>الأهم الثقافة والتعلّم</option></select></label>
+            <label class="field"><span>العمل أو المهنة</span><select name="career"><option value="">لا يشترط</option><option>يعمل/تعمل</option><option>يفضّل التفرغ للأسرة</option><option>عمل مرن أو من المنزل</option><option>حسب التفاهم</option></select></label>
+            <label class="field"><span>الطموح المهني</span><select name="ambition"><option value="">لم أحدد</option><option>طموح مهني واضح</option><option>توازن بين العمل والأسرة</option><option>نمو مشترك ودعم متبادل</option></select></label>
+            <label class="field"><span>الاهتمامات والهوايات</span><input name="hobbies" placeholder="القراءة، الرياضة، السفر..."></label>
+          </div>
+        </section>
+
+        <section class="form-section">
+          <div class="section-title"><span class="section-icon">04</span><div><h3>الحياة الأسرية</h3><p>توقعات مهمة تُناقش بصراحة واحترام.</p></div></div>
+          <div class="grid two">
+            <label class="field"><span>الرغبة في الإنجاب</span><select name="children"><option value="">لم أحدد</option><option>نعم</option><option>لا</option><option>نناقش الأمر معاً</option></select></label>
+            <label class="field"><span>عدد الأطفال (إن رغبت)</span><input name="childrenCount" type="number" min="0" max="20" placeholder="عدد تقريبي"></label>
+            <label class="field"><span>السكن بعد الزواج</span><select name="housing"><option value="">لم أحدد</option><option>سكن مستقل</option><option>قريب من الأسرة</option><option>مع الأسرة مؤقتاً</option><option>حسب الإمكانات والاتفاق</option></select></label>
+            <label class="field"><span>العلاقة مع العائلتين</span><select name="families"><option value="">لم أحدد</option><option>صلة واحترام مع حدود واضحة</option><option>تواصل عائلي مستمر</option><option>خصوصية أكبر للزوجين</option></select></label>
+            <label class="field"><span>تقسيم مسؤوليات المنزل</span><select name="housework"><option value="">لم أحدد</option><option>تعاون حسب الوقت والقدرة</option><option>تقسيم متفق عليه</option><option>نناقشها حسب ظروفنا</option></select></label>
+            <label class="field"><span>إدارة المال</span><select name="finances"><option value="">لم أحدد</option><option>ميزانية مشتركة متفق عليها</option><option>استقلال مالي مع مشاركة واضحة</option><option>نحددها بالحوار</option></select></label>
+          </div>
+        </section>
+
+        <section class="form-section">
+          <div class="section-title"><span class="section-icon">05</span><div><h3>أسلوب الحياة والتواصل</h3><p>تفاصيل يومية قد تصنع فرقاً كبيراً.</p></div></div>
+          <div class="check-grid">
+            <label class="check-card"><input type="checkbox" name="lifestyle" value="هادئ وبسيط"><span>هادئ وبسيط</span></label>
+            <label class="check-card"><input type="checkbox" name="lifestyle" value="اجتماعي"><span>اجتماعي</span></label>
+            <label class="check-card"><input type="checkbox" name="lifestyle" value="محب للسفر"><span>محب للسفر</span></label>
+            <label class="check-card"><input type="checkbox" name="lifestyle" value="يهتم بالصحة والرياضة"><span>يهتم بالصحة والرياضة</span></label>
+            <label class="check-card"><input type="checkbox" name="lifestyle" value="يقدّر الخصوصية"><span>يقدّر الخصوصية</span></label>
+            <label class="check-card"><input type="checkbox" name="lifestyle" value="يحب التطوع والمجتمع"><span>يحب التطوع والمجتمع</span></label>
+          </div>
+          <div class="grid two">
+            <label class="field"><span>طريقة التواصل المفضّلة</span><select name="communication"><option value="">لم أحدد</option><option>حوار مباشر وهادئ</option><option>مشاركة يومية وتفاصيل</option><option>مساحة شخصية مع تواصل منتظم</option></select></label>
+            <label class="field"><span>التعامل مع الخلاف</span><select name="conflict"><option value="">لم أحدد</option><option>الحوار فور الهدوء</option><option>وقت قصير ثم نقاش</option><option>الاستعانة بمختص عند الحاجة</option></select></label>
+          </div>
+        </section>
+
+        <section class="form-section">
+          <div class="section-title"><span class="section-icon">06</span><div><h3>المظهر والتفضيلات الشخصية</h3><p>اختياري تماماً؛ اجعل التركيز على التوافق والاحترام.</p></div></div>
+          <div class="grid two">
+            <label class="field"><span>الطول (اختياري)</span><input name="height" placeholder="مثلاً: لا يشترط أو نطاق تقريبي"></label>
+            <label class="field"><span>تفضيلات عامة (اختياري)</span><input name="appearance" placeholder="اكتبها بلطف واحترام"></label>
+            <label class="field"><span>هل توجد تفضيلات صحية/معيشية؟</span><input name="healthLifestyle" placeholder="اختياري، دون تفاصيل طبية حساسة"></label>
+            <label class="field"><span>أمور لا تقبل التنازل عنها</span><input name="nonNegotiables" placeholder="حدود أو مبادئ أساسية"></label>
+          </div>
+        </section>
+
+        <section class="form-section">
+          <div class="section-title"><span class="section-icon">07</span><div><h3>الأولويات والملاحظات</h3><p>ميّز بين الضروري والمفضّل، فليس كل شيء شرطاً.</p></div></div>
+          <div class="grid two">
+            <label class="field"><span>أهم 3 أولويات</span><textarea name="topPriorities" rows="3" placeholder="1. ...&#10;2. ...&#10;3. ..."></textarea></label>
+            <label class="field"><span>أمور مرنة يمكن التفاهم حولها</span><textarea name="flexible" rows="3" placeholder="ما الذي يمكن التنازل عنه أو التفاوض حوله؟"></textarea></label>
+            <label class="field full"><span>رسالة أو وصف لشريك الحياة الذي أتمناه</span><textarea name="notes" rows="4" placeholder="اكتب رؤيتك للعلاقة التي تريد بناءها..."></textarea></label>
+          </div>
+        </section>
+
+        <div class="form-actions">
+          <button class="btn primary" type="submit">حفظ على هذا الجهاز <span>✓</span></button>
+          <button class="btn secondary" type="button" id="downloadBtn">تنزيل ملف JSON</button>
+          <button class="btn secondary" type="button" id="printBtn">طباعة / PDF</button>
+          <button class="btn danger" type="button" id="clearBtn">مسح النموذج</button>
+        </div>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+    <footer><span>ميثاق © <span id="year"></span></span><span>صُمّم ليكون مساحة للتفكير، لا قائمة شروط جامدة.</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
